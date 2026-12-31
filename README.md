@@ -72,11 +72,11 @@ asyncio.run(main())
     <br>
     <b>Hamo • حـمــو</b>
     <br>
-    <a href="https://www.instagram.com/4.4cq/">
+    <a href="https://www.instagram.com/by_7amo/">
         Instagram <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram" width="20">
     </a>
     • 
-    <a href="https://t.me/hamo_back">
+    <a href="https://t.me/api_3">
         <img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Telegram_logo.svg" alt="Telegram" width="20"> Telegram
     </a>
 </p>
