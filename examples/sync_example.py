@@ -1,8 +1,8 @@
 ####################################
 ## Author : Mohamed Ahmed Amer | Hamo
 ## Github : https://github.com/H7AM0
-## Telegram : https://t.me/hamo_back
-## Instagram : https://instagram.com/4.4cq/
+## Telegram : https://t.me/api_3
+## Instagram : https://instagram.com/by_7amo/
 ####################################
 ##### pip install GmailBox==1.0.0
 ####################################
